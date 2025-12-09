@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../estilos/est1.css">
+</head>
+<body>
+     <div class="container">
+    <h1> Carrusel Navideño</h1>
+    <div class="carousel">
+      <img id="imagen" src="../img/navidad1.jpg" alt="Navidad">
+      <br>
+      <button onclick="prev()">Anterior</button>
+      <button onclick="next()">Siguiente</button>
+    </div>
+  </div>
+
+  <script>
+    const fotos = ["../img/navidad1.jpg","../img/navidad2.jpg","../img/navidad3.jfif"];
+    let i = 0;
+    function mostrar(){ document.getElementById("imagen").src = fotos[i]; }
+    function prev(){ i = (i-1+fotos.length)%fotos.length; mostrar(); }
+    function next(){ i = (i+1)%fotos.length; mostrar(); }
+  </script>
+</body>
+</html>

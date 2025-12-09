@@ -1,0 +1,81 @@
+:root {
+  --rojo: #c62828;
+  --verde: #2e7d32;
+  --bg: #fffdf7;
+  --texto: #333;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--texto);
+}
+
+/* Contenedor principal */
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Títulos */
+h1 {
+  color: var(--rojo);
+  margin-bottom: 20px;
+}
+
+/* Enlaces */
+a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  background: var(--verde);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+a:hover {
+  background: var(--rojo);
+}
+
+/* Carta */
+.carta {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border: 2px solid var(--rojo);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.carta .firma {
+  text-align: right;
+  color: var(--verde);
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Carrusel */
+.carousel {
+  text-align: center;
+  margin-top: 20px;
+}
+.carousel img {
+  width: 80%;
+  max-width: 500px;
+  border-radius: 12px;
+}
+button {
+  margin: 10px;
+  padding: 10px 15px;
+  background: var(--rojo);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover {
+  background: var(--verde);
+}
